@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🛒Ro'yxatdan o'tish🛒</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div class="container register">
+        <input type="text" placeholder="to'liq ismingiz">
+        <input type="tel" placeholder="telefon raqamingiz">
+        <input type="text" placeholder="login">
+        <input type="password" placeholder="parol">
+        <button>Ro'yxatdan o'tish🛒</button>
+        <a href="login.html">menda akkaunt bor</a>
+     </div>
+<script>
+     function register() {
+    let reg_fullname = document.querySelector(".reg_fullname").value;
+    let reg_phone = document.querySelector(".reg_phone").value;
+    let reg_login = document.querySelector(".reg_login").value;
+    let reg_password = document.querySelector(".reg_password").value;
+
+
+    localStorage.setItem("user", JSON.stringify({
+        fullname: reg_fullname,
+        phone: reg_phone,
+        login: reg_login,
+        password: reg_password
+    }));
+
+
+button.addEventListener("click", function() {
+   
+    localStorage.setItem("login", login.value);  
+    localStorage.setItem("parol", parol.value);  
+
+
+   
+    window.location.href = "login.html";
+});
+
+
+}
+</script>
+</body>
+</html>
+
+
+
+
+
+
